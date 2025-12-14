@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  /* width: 100vw;
+  height: 100vh;
+  background-image: url("https://www.nhm.ac.uk/content/dam/nhm-www/discover/what-is-space/what-is-space-milky-way-full-width.jpg.thumb.1920.1920.png");
+  background-repeat: no-repeat;
+  background-size: 100% 100%; */
+  background-color: black;
+  width: 100%;
+  height: 100vh;
+}
+main {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  /* background-color: red; */
+  align-items: center;
+}
+/* 
+#planets {
+  display: flex;
+  flex-wrap: wrap;
+} */
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+  list-style: none;
+  width: 100%;
+
+  li {
+    width: 6rem;
+    height: 6rem;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    animation: spin 90s linear infinite;
+  }
+
+  li:hover {
+    cursor: pointer;
+    scale: 1.02;
+  }
+}
+/* en liten spin animation */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Skapar en element som täker hela skärmen och gör den transparant. För att kunna stänga modal när man klickar på den */
+
+aside {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: linear-gradient(#0c164d, #190b22);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+
+  /*Själva rutan med info som är i våran transparant element*/
+  article {
+    /* background-color: rgba(196, 36, 36, 0.9); */
+    h2 {
+      color: yellow;
+    }
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 600px;
+    color: white;
+  }
+}
+/*Namnen nedan är på svenska för att matcha deras planet.name*/
+.solen {
+  width: 20rem;
+  height: 20rem;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg/2146px-The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg");
+}
+
+.merkurius {
+  background-image: url("https://science.nasa.gov/wp-content/uploads/2023/09/spectra-mercury.jpg?w=1024");
+}
+
+.venus {
+  background-image: url("https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/03/venus-mariner-10-pia23791-fig2.jpg?w=1096&h=1096&fit=clip&crop=faces%2Cfocalpoint");
+}
+
+.jorden {
+  background-image: url("https://assets.science.nasa.gov/dynamicimage/assets/science/cds/kids/nasa-kids-science/earth/why-does-nasa-study-earth/earth1.jpg?w=2048&h=2048&fit=clip&crop=faces%2Cfocalpoint");
+}
+
+.mars {
+  background-image: url("https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/7/7808_global-color-views-mars-PIA00407-full2.jpg?w=1600&h=1600&fit=clip&crop=faces%2Cfocalpoint");
+}
+
+.jupiter {
+  background-image: url("https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia00/pia00343/jpeg/PIA00343.jpg?w=840&h=840&fit=clip&crop=faces%2Cfocalpoint");
+}
+
+.saturnus {
+  position: relative;
+  background-image: url("https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/03/saturn-farewell-pia21345.jpg?w=3545&h=1834&fit=clip&crop=faces%2Cfocalpoint");
+}
+
+.uranus {
+  background-image: url("https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/p/i/a/1/PIA18182-1.jpg?w=1720&h=1720&fit=clip&crop=faces%2Cfocalpoint");
+}
+
+.neptunus {
+  background-image: url("https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/p/i/a/0/PIA01492-1.jpg?w=2188&h=2185&fit=clip&crop=faces%2Cfocalpoint");
+}
