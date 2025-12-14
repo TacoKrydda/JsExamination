@@ -20,7 +20,6 @@ async function gerApiKey() {
 
 // Hämtar data från api
 async function loadPlanets() {
-  console.log(apiKey);
   if (!apiKey) {
     await gerApiKey(); // hämta nyckel om den inte finns
   }
@@ -35,7 +34,7 @@ async function loadPlanets() {
     });
 
     if (!resp.ok) {
-      list.innerHTML = `<li>Fel ${resp.status}: Servern is down...<br> Abandoned ship!!! <br> <img src="assets/img/ming.jpg" alt="ming" class="ming" /></li>`;
+      list.innerHTML = `<li class="ming">Fel ${resp.status}: Servern is down...<br> Abandoned ship!!! <br> <img src="assets/img/ming.jpg" alt="ming"  /></li>`;
       document.body.appendChild(list);
       return;
     }
